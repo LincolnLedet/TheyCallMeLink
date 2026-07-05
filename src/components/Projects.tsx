@@ -76,14 +76,7 @@ const Projects: React.FC = () => {
                     </div>
                 </a>
 
-                <a href="https://samuraitestdrive.band/" target="_blank" rel="noopener noreferrer" className={cardClass(3)} onClick={handleTap(3)}>
-                    <img src={samuraiPic} alt="Image 4" />
-                    <div className={styles.overlayText}>
-                        <p>Samurai Test Drive</p>
-                        The official site for my jazz fusion band, with shows, videos, and booking info.
 
-                    </div>
-                </a>
 
                 <a href="https://the-sensationalist.xyz" target="_blank" rel="noopener noreferrer" className={cardClass(0)} onClick={handleTap(0)}>
                     <img src={sensationalistPic} alt="Image 1" />
