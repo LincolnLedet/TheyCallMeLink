@@ -1,0 +1,38 @@
+.footer {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px 25px;
+    margin-top: auto;
+    background-color: var(--c10);
+    /* one shade darker than c10, still derived from the generated palette */
+    background-color: color-mix(in srgb, var(--c10) 75%, black);
+}
+
+.icons {
+    display: flex;
+    flex-direction: row;
+    gap: 18px;
+}
+
+.icon {
+    filter: invert(100%) sepia(0%) saturate(1794%) hue-rotate(12deg) brightness(118%) contrast(80%);
+    height: 18px;
+    width: 18px;
+    opacity: 0.6;
+    transition: opacity 0.2s ease-in-out;
+}
+
+.icon:hover {
+    opacity: 1;
+}
+
+.copyright {
+    font-size: 0.75em;
+    color: whitesmoke;
+    opacity: 0.5;
+    margin: 0;
+}

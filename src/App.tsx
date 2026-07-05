@@ -5,6 +5,7 @@ import NavBar from "./components/NavBar.tsx";
 import About from "./components/About.tsx";
 import Projects from "./components/Projects.tsx";
 import Resume from "./components/Resume.tsx";
+import Footer from "./components/Footer.tsx";
 
 function App() {
   const aboutRef   = useRef<HTMLDivElement | null>(null)
@@ -35,6 +36,8 @@ function App() {
             <Resume/>
         </div>
       </div>
+
+      <Footer/>
       
 
     </>

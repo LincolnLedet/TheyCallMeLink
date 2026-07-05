@@ -1,15 +1,43 @@
-import React from "react";
+import React, { useEffect, useState } from "react";
 import styles from "./Projects.module.css";
 import sensationalistPic from "../assets/Sensationalist.png";
 import stockPic from "../assets/stockImg.jpg";
 import guitarPic from "../assets/GuitarPedal.png"
+import pixelSunPic from "../assets/PixelSun.png"
+import samuraiPic from "../assets/SamuraiTestDrive.png"
 
 const Projects: React.FC = () => {
+    // On touch devices there is no hover, so the first tap reveals the
+    // overlay details and only a second tap follows the link.
+    const [activeIndex, setActiveIndex] = useState<number | null>(null);
+
+    useEffect(() => {
+        if (activeIndex === null) return;
+        const clearActive = (e: MouseEvent) => {
+            if (!(e.target as HTMLElement).closest(`.${styles.gridItem}`)) {
+                setActiveIndex(null);
+            }
+        };
+        document.addEventListener("click", clearActive);
+        return () => document.removeEventListener("click", clearActive);
+    }, [activeIndex]);
+
+    const handleTap = (index: number) => (e: React.MouseEvent<HTMLAnchorElement>) => {
+        const isTouchOnly = window.matchMedia("(hover: none)").matches;
+        if (isTouchOnly && activeIndex !== index) {
+            e.preventDefault();
+            setActiveIndex(index);
+        }
+    };
+
+    const cardClass = (index: number) =>
+        activeIndex === index ? `${styles.gridItem} ${styles.tapActive}` : styles.gridItem;
+
     return (
         <div className={styles.ProjectSection}>
             <h1>My Projects</h1>
             <div className={styles.gridContainer}>
-                <a href="https://the-sensationalist.xyz" target="_blank" rel="noopener noreferrer" className={styles.gridItem}>
+                <a href="https://the-sensationalist.xyz" target="_blank" rel="noopener noreferrer" className={cardClass(0)} onClick={handleTap(0)}>
                     <img src={sensationalistPic} alt="Image 1" />
                     <div className={styles.overlayText}>
                         <p> The Sensationalist</p>
@@ -18,7 +46,7 @@ const Projects: React.FC = () => {
                     </div>
                 </a>
 
-                <a href="https://github.com/LincolnLedet/StockSentimentAnalysis" target="_blank" rel="noopener noreferrer" className={styles.gridItem}>
+                <a href="https://github.com/LincolnLedet/StockSentimentAnalysis" target="_blank" rel="noopener noreferrer" className={cardClass(1)} onClick={handleTap(1)}>
                     <img src={stockPic} alt="Image 2" />
                     <div className={styles.overlayText}>
                         <p>Stock Sentiment Analysis</p>
@@ -27,7 +55,7 @@ const Projects: React.FC = () => {
                     </div>
                 </a>
 
-                <a href="https://devpost.com/software/python-guitar-pedal" target="_blank" rel="noopener noreferrer" className={styles.gridItem}>
+                <a href="https://devpost.com/software/python-guitar-pedal" target="_blank" rel="noopener noreferrer" className={cardClass(2)} onClick={handleTap(2)}>
                     <img src={guitarPic} alt="Image 3" />
                     <div className={styles.overlayText}>
                         <p>Python Audio Processor</p>
@@ -36,16 +64,35 @@ const Projects: React.FC = () => {
                     </div>
                 </a>
 
+                <a href="https://samuraitestdrive.band/" target="_blank" rel="noopener noreferrer" className={cardClass(3)} onClick={handleTap(3)}>
+                    <img src={samuraiPic} alt="Image 4" />
+                    <div className={styles.overlayText}>
+                        <p>Samurai Test Drive</p>
+                        The official site for my jazz fusion band, with shows, videos, and booking info.
+
+                    </div>
+                </a>
+
+                <a href="https://github.com/LincolnLedet/SunDial" target="_blank" rel="noopener noreferrer" className={cardClass(4)} onClick={handleTap(4)}>
+                    <img src={pixelSunPic} alt="Image 5" />
+                    <div className={styles.overlayText}>
+                        <p>SunDial</p>
+                        Predicts if any point is in shade using USGS LiDAR scans and raytraced solar positions.
+
+                    </div>
+                </a>
 
 
-                
+
+
             </div>
             <div className={styles.rockLayer2}>
                 <svg
                     xmlns="http://www.w3.org/2000/svg"
-                    viewBox="0 8 101 4"
-                    width="2000px"
+                    viewBox="0 8 100 4"
+                    width="100%"
                     height="180px"
+                    preserveAspectRatio="none"
                 >
                     <path
                         className={styles.rockLayerPath}

@@ -15,8 +15,8 @@ const aboutSection: React.FC = () => {
             <div className={styles.aboutSection}>
                 <div className={styles.info}>
                     <h1>Hey, I'm Lincoln</h1>
-                    <p>I'm a Full-Stack Software Developer and graduate from The University of Georgia. I used to work as a restoration botany technician in the mountains of Northern California, an experience that inspired this website’s design.</p>
-                    <p>Outside of software, I spend my time gardening, playing guitar, organizing community events, and staying active through hiking, biking, and skateboarding. I believe hobbies and artistic outlets boost my creativity, happiness and productivity.</p>
+                    <p>I'm a Full-Stack Software Developer and graduate from The University of Georgia.</p>
+                    <p>Outside of software, I spend my time gardening, playing piano, studying nature, and staying active through hiking and skateboarding. I believe hobbies and artistic outlets boost my creativity, happiness and productivity.</p>
                     <p>Thank you for checking out my website! Feel free to look around and explore some of my projects and easter eggs!</p>
                     <div className={styles.linksWithIcons}>
                         <a href="https://github.com/LincolnLedet" target="_blank" rel="noopener noreferrer">
@@ -37,8 +37,9 @@ const aboutSection: React.FC = () => {
                 <svg
                     xmlns="http://www.w3.org/2000/svg"
                     viewBox="0 8 100 5"
-                    width="2000px"
+                    width="100%"
                     height="180px"
+                    preserveAspectRatio="none"
 
 
                 >

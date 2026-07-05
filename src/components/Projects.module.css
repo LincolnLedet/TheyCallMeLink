@@ -75,7 +75,22 @@ h1 {
 }
 .gridItem:hover .overlayText {
     opacity: 1;
-    
+
+}
+
+/* Tap-activated state for touch devices, mirrors the hover styles */
+.gridItem.tapActive img {
+    transition: width 0.5s ease-in-out, height 0.5s ease-in-out, opacity 0.4s ease-in-out;
+    opacity: 0;
+    border-radius: 20px;
+}
+
+.gridItem.tapActive {
+    transform: scale(0.9);
+}
+
+.gridItem.tapActive .overlayText {
+    opacity: 1;
 }
 
 
