@@ -37,20 +37,32 @@ const Projects: React.FC = () => {
         <div className={styles.ProjectSection}>
             <h1>My Projects</h1>
             <div className={styles.gridContainer}>
-                <a href="https://the-sensationalist.xyz" target="_blank" rel="noopener noreferrer" className={cardClass(0)} onClick={handleTap(0)}>
-                    <img src={sensationalistPic} alt="Image 1" />
+
+                                <a href="https://github.com/LincolnLedet/SunDial" target="_blank" rel="noopener noreferrer" className={cardClass(4)} onClick={handleTap(4)}>
+                    <img src={pixelSunPic} alt="Image 5" />
                     <div className={styles.overlayText}>
-                        <p> The Sensationalist</p>
-                        A full‑stack publication website.
+                        <p>SunDial</p>
+                        Predicts if any point is in shade using USGS LiDAR scans and raytraced solar positions.
 
                     </div>
                 </a>
+
+
 
                 <a href="https://github.com/LincolnLedet/StockSentimentAnalysis" target="_blank" rel="noopener noreferrer" className={cardClass(1)} onClick={handleTap(1)}>
                     <img src={stockPic} alt="Image 2" />
                     <div className={styles.overlayText}>
                         <p>Stock Sentiment Analysis</p>
                         A tool that predicts stock price changes based on recent news headlines.
+
+                    </div>
+                </a>
+
+                <a href="https://samuraitestdrive.band/" target="_blank" rel="noopener noreferrer" className={cardClass(3)} onClick={handleTap(3)}>
+                    <img src={samuraiPic} alt="Image 4" />
+                    <div className={styles.overlayText}>
+                        <p>Samurai Test Drive</p>
+                        The official site for my jazz fusion band, with shows, videos, and booking info.
 
                     </div>
                 </a>
@@ -73,15 +85,14 @@ const Projects: React.FC = () => {
                     </div>
                 </a>
 
-                <a href="https://github.com/LincolnLedet/SunDial" target="_blank" rel="noopener noreferrer" className={cardClass(4)} onClick={handleTap(4)}>
-                    <img src={pixelSunPic} alt="Image 5" />
+                <a href="https://the-sensationalist.xyz" target="_blank" rel="noopener noreferrer" className={cardClass(0)} onClick={handleTap(0)}>
+                    <img src={sensationalistPic} alt="Image 1" />
                     <div className={styles.overlayText}>
-                        <p>SunDial</p>
-                        Predicts if any point is in shade using USGS LiDAR scans and raytraced solar positions.
+                        <p> The Sensationalist</p>
+                        A full‑stack publication website.
 
                     </div>
                 </a>
-
 
 
 
