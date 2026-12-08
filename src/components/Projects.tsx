@@ -1,6 +1,5 @@
 import React, { useEffect, useState } from "react";
 import styles from "./Projects.module.css";
-import sensationalistPic from "../assets/Sensationalist.png";
 import stockPic from "../assets/stockImg.jpg";
 import guitarPic from "../assets/GuitarPedal.png"
 import pixelSunPic from "../assets/PixelSun.png"
@@ -76,17 +75,15 @@ const Projects: React.FC = () => {
                     </div>
                 </a>
 
-
-
-                <a href="https://the-sensationalist.xyz" target="_blank" rel="noopener noreferrer" className={cardClass(0)} onClick={handleTap(0)}>
-                    <img src={sensationalistPic} alt="Image 1" />
+                {/* Icon is loaded live from the server because it changes every few weeks. */}
+                <a href="https://mcdash.heyim.link/" target="_blank" rel="noopener noreferrer" className={cardClass(0)} onClick={handleTap(0)}>
+                    <img src="https://mcdash.heyim.link/server-icon.png" alt="Minecraft server icon" style={{ imageRendering: "pixelated" }} />
                     <div className={styles.overlayText}>
-                        <p> The Sensationalist</p>
-                        A full‑stack publication website.
+                        <p>MC Dash</p>
+                        A minecraft server I casually manage and play on with my friends
 
                     </div>
                 </a>
-
 
 
             </div>
