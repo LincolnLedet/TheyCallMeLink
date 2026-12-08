@@ -37,40 +37,11 @@ const Projects: React.FC = () => {
             <h1>My Projects</h1>
             <div className={styles.gridContainer}>
 
-                                <a href="https://github.com/LincolnLedet/SunDial" target="_blank" rel="noopener noreferrer" className={cardClass(4)} onClick={handleTap(4)}>
-                    <img src={pixelSunPic} alt="Image 5" />
-                    <div className={styles.overlayText}>
-                        <p>SunDial</p>
-                        Predicts if any point is in shade using USGS LiDAR scans and raytraced solar positions.
-
-                    </div>
-                </a>
-
-
-
-                <a href="https://github.com/LincolnLedet/StockSentimentAnalysis" target="_blank" rel="noopener noreferrer" className={cardClass(1)} onClick={handleTap(1)}>
-                    <img src={stockPic} alt="Image 2" />
-                    <div className={styles.overlayText}>
-                        <p>Stock Sentiment Analysis</p>
-                        A tool that predicts stock price changes based on recent news headlines.
-
-                    </div>
-                </a>
-
                 <a href="https://samuraitestdrive.band/" target="_blank" rel="noopener noreferrer" className={cardClass(3)} onClick={handleTap(3)}>
                     <img src={samuraiPic} alt="Image 4" />
                     <div className={styles.overlayText}>
                         <p>Samurai Test Drive</p>
                         The official site for my jazz fusion band, with shows, videos, and booking info.
-
-                    </div>
-                </a>
-
-                <a href="https://devpost.com/software/python-guitar-pedal" target="_blank" rel="noopener noreferrer" className={cardClass(2)} onClick={handleTap(2)}>
-                    <img src={guitarPic} alt="Image 3" />
-                    <div className={styles.overlayText}>
-                        <p>Python Audio Processor</p>
-                        A Python app for guitar effects that visualizes and manipulates audio signals.
 
                     </div>
                 </a>
@@ -85,6 +56,32 @@ const Projects: React.FC = () => {
                     </div>
                 </a>
 
+                <a href="https://github.com/LincolnLedet/SunDial" target="_blank" rel="noopener noreferrer" className={cardClass(4)} onClick={handleTap(4)}>
+                    <img src={pixelSunPic} alt="Image 5" />
+                    <div className={styles.overlayText}>
+                        <p>SunDial</p>
+                        Predicts if any point is in shade using USGS LiDAR scans and raytraced solar positions.
+
+                    </div>
+                </a>
+
+                <a href="https://github.com/LincolnLedet/StockSentimentAnalysis" target="_blank" rel="noopener noreferrer" className={cardClass(1)} onClick={handleTap(1)}>
+                    <img src={stockPic} alt="Image 2" />
+                    <div className={styles.overlayText}>
+                        <p>Stock Sentiment Analysis</p>
+                        A tool that predicts stock price changes based on recent news headlines.
+
+                    </div>
+                </a>
+
+                <a href="https://devpost.com/software/python-guitar-pedal" target="_blank" rel="noopener noreferrer" className={cardClass(2)} onClick={handleTap(2)}>
+                    <img src={guitarPic} alt="Image 3" />
+                    <div className={styles.overlayText}>
+                        <p>Python Audio Processor</p>
+                        A Python app for guitar effects that visualizes and manipulates audio signals.
+
+                    </div>
+                </a>
 
             </div>
             <div className={styles.rockLayer2}>
